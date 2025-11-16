@@ -1,0 +1,456 @@
+[
+  {
+    "id": 1,
+    "name": "Manhattan",
+    "category": "Spirit-Forward",
+    "spirit": "Whiskey",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Rye Whiskey", "amount": "2", "unit": "oz" },
+      { "name": "Sweet Vermouth", "amount": "1", "unit": "oz" },
+      { "name": "Angostura Bitters", "amount": "2", "unit": "D" }
+    ],
+    "instructions": [
+      "Add all ingredients to a mixing glass with ice",
+      "Stir for 30 seconds until chilled",
+      "Strain into a coupe glass",
+      "Garnish with a cherry"
+    ],
+    "garnish": "Maraschino cherry",
+    "glassware": "Coupe",
+    "ice": "none"
+  },
+  {
+    "id": 2,
+    "name": "Negroni",
+    "category": "Spirit-Forward",
+    "spirit": "Gin",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Gin", "amount": "1", "unit": "oz" },
+      { "name": "Campari", "amount": "1", "unit": "oz" },
+      { "name": "Sweet Vermouth", "amount": "1", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add all ingredients to a mixing glass with ice",
+      "Stir for 30 seconds until chilled",
+      "Strain into a rocks glass over a large ice cube",
+      "Garnish with an orange twist"
+    ],
+    "garnish": "Orange twist",
+    "glassware": "Rocks",
+    "ice": "Large cube"
+  },
+  {
+    "id": 3,
+    "name": "Daiquiri",
+    "category": "Sour",
+    "spirit": "Rum",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "White Rum", "amount": "2", "unit": "oz" },
+      { "name": "Lime Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add all ingredients to a cocktail shaker with ice",
+      "Shake vigorously for 10-15 seconds",
+      "Strain into a coupe glass",
+      "Garnish with a lime wheel"
+    ],
+    "garnish": "Lime wheel",
+    "glassware": "Coupe",
+    "ice": "none"
+  },
+  {
+    "id": 4,
+    "name": "Old Fashioned",
+    "category": "Spirit-Forward",
+    "spirit": "Whiskey",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Bourbon Whiskey", "amount": "2", "unit": "oz" },
+      { "name": "Sugar", "amount": "1", "unit": "cube" },
+      { "name": "Angostura Bitters", "amount": "2", "unit": "D" },
+      { "name": "Water", "amount": "1", "unit": "splash" }
+    ],
+    "instructions": [
+      "Place sugar cube in a rocks glass",
+      "Add bitters and a splash of water",
+      "Muddle gently until sugar dissolves",
+      "Add whiskey and stir",
+      "Add a large ice cube",
+      "Garnish with an orange twist"
+    ],
+    "garnish": "Orange twist",
+    "glassware": "Rocks",
+    "ice": "Large cube"
+  },
+  {
+    "id": 5,
+    "name": "Whiskey Sour",
+    "category": "Sour",
+    "spirit": "Whiskey",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Bourbon Whiskey", "amount": "2", "unit": "oz" },
+      { "name": "Lemon Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add all ingredients to a cocktail shaker with ice",
+      "Shake vigorously for 10-15 seconds",
+      "Strain into a rocks glass over fresh ice",
+      "Garnish with a cherry and orange slice"
+    ],
+    "garnish": "Cherry and orange slice",
+    "glassware": "Rocks",
+    "ice": "Cubed"
+  },
+  {
+    "id": 6,
+    "name": "Tom Collins",
+    "category": "Fizz/Sling",
+    "spirit": "Gin",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Gin", "amount": "2", "unit": "oz" },
+      { "name": "Lemon Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" },
+      { "name": "Soda Water", "amount": "2", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add gin, lemon juice, and simple syrup to a shaker with ice",
+      "Shake for 10-15 seconds",
+      "Strain into a tall glass filled with fresh ice",
+      "Top with soda water",
+      "Garnish with a cherry and lemon wheel"
+    ],
+    "garnish": "Cherry and lemon wheel",
+    "glassware": "Tall/Collins",
+    "ice": "Cubed"
+  },
+  {
+    "id": 7,
+    "name": "Sazerac",
+    "category": "Spirit-Forward",
+    "spirit": "Rye Whiskey",
+    "difficulty": "Intermediate",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Rye Whiskey", "amount": "2", "unit": "oz" },
+      { "name": "Absinthe", "amount": "0.25", "unit": "oz" },
+      { "name": "Peychaud's Bitters", "amount": "3", "unit": "D" },
+      { "name": "Sugar", "amount": "1", "unit": "cube" }
+    ],
+    "instructions": [
+      "Rinse a rocks glass with absinthe and discard excess",
+      "Add sugar cube to the glass",
+      "Add bitters and a splash of water",
+      "Muddle gently until sugar dissolves",
+      "Add rye whiskey and stir",
+      "Add ice",
+      "Garnish with a lemon twist"
+    ],
+    "garnish": "Lemon twist",
+    "glassware": "Rocks",
+    "ice": "Cubed"
+  },
+  {
+    "id": 8,
+    "name": "Paloma",
+    "category": "Built",
+    "spirit": "Tequila",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Tequila", "amount": "2", "unit": "oz" },
+      { "name": "Grapefruit Juice", "amount": "2", "unit": "oz" },
+      { "name": "Lime Juice", "amount": "0.5", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "1", "unit": "oz" },
+      { "name": "Club Soda", "amount": "4", "unit": "oz" }
+    ],
+    "instructions": [
+      "Salt and/or Tajin Rim a highball glass",
+      "Add tequila, grapefruit juice, lime juice, and simple syrup",
+      "add ice and stir",
+      "Top with soda water"
+    ],
+    "garnish": "Grapefruit slice or lime wheel",
+    "glassware": "Highball",
+    "ice": "Cubed"
+  },
+  {
+    "id": 9,
+    "name": "Sidecar",
+    "category": "Sour",
+    "spirit": "Brandy",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Cognac", "amount": "2", "unit": "oz" },
+      { "name": "Cointreau", "amount": "1", "unit": "oz" },
+      { "name": "Lemon Juice", "amount": "0.75", "unit": "oz" }
+    ],
+    "instructions": [
+      "Rim cocktail glass with sugar",
+      "Add all ingredients to a cocktail shaker with ice",
+      "Shake vigorously for 10-15 seconds",
+      "Strain into a coupe glass",
+      "Garnish with a lemon twist"
+    ],
+    "garnish": "Lemon twist / sugar",
+    "glassware": "Coupe",
+    "ice": "none"
+  },
+  {
+    "id": 10,
+    "name": "Martinez",
+    "category": "Spirit-Forward",
+    "spirit": "Gin",
+    "difficulty": "Intermediate",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Gin", "amount": "2", "unit": "oz" },
+      { "name": "Sweet Vermouth", "amount": "1", "unit": "oz" },
+      { "name": "Maraschino Liqueur", "amount": "0.25", "unit": "oz" },
+      { "name": "Angostura Bitters", "amount": "2", "unit": "D" }
+    ],
+    "instructions": [
+      "Add all ingredients to a mixing glass with ice",
+      "Stir for 30 seconds until chilled",
+      "Strain into a coupe glass",
+      "Garnish with a cherry"
+    ],
+    "garnish": "Maraschino cherry",
+    "glassware": "Coupe",
+    "ice": "none"
+  },
+  {
+    "id": 11,
+    "name": "Pisco Sour",
+    "category": "Sour",
+    "spirit": "Pisco",
+    "difficulty": "Intermediate",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Pisco", "amount": "2", "unit": "oz" },
+      { "name": "Lime Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" },
+      { "name": "Egg White", "amount": "1", "unit": "whole" },
+      { "name": "Angostura Bitters", "amount": "2", "unit": "D" }
+    ],
+    "instructions": [
+      "Add pisco, lime juice, simple syrup, and egg white to a shaker without ice",
+      "Shake vigorously for 10 seconds (dry shake)",
+      "Add ice to the shaker",
+      "Shake again for 10-15 seconds",
+      "Strain into a coupe glass",
+      "Top with a dash of Angostura bitters on the foam"
+    ],
+    "garnish": "Bitters on foam",
+    "glassware": "Coupe",
+    "ice": "none"
+  },
+  {
+    "id": 12,
+    "name": "French 75",
+    "category": "Fizz/Sparkle",
+    "spirit": "Gin",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Gin", "amount": "0.75", "unit": "oz" },
+      { "name": "Lemon Juice", "amount": "0.5", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" },
+      { "name": "Champagne", "amount": "3", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add gin, lemon juice, and simple syrup to a shaker with ice",
+      "Shake for 10-15 seconds",
+      "Strain into a champagne flute",
+      "Top with champagne",
+      "Garnish with a lemon twist"
+    ],
+    "garnish": "Lemon twist",
+    "glassware": "Champagne flute",
+    "ice": "none"
+  },
+  {
+    "id": 13,
+    "name": "Mint Julep",
+    "category": "Punch",
+    "spirit": "Bourbon",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Bourbon Whiskey", "amount": "2", "unit": "oz" },
+      { "name": "Mint Leaves", "amount": "10", "unit": "leaves" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" },
+      { "name": "Water", "amount": "0.5", "unit": "oz" }
+    ],
+    "instructions": [
+      "Place mint leaves and simple syrup in a julep cup",
+      "Gently muddle to release mint oils",
+      "Add bourbon and water",
+      "Fill with crushed ice",
+      "Stir gently",
+      "Garnish with a mint sprig"
+    ],
+    "garnish": "Fresh mint sprig",
+    "glassware": "Julep cup",
+    "ice": "Crushed"
+  },
+  {
+    "id": 14,
+    "name": "Last Word",
+    "category": "Sour",
+    "spirit": "Gin",
+    "difficulty": "Intermediate",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Gin", "amount": "0.75", "unit": "oz" },
+      { "name": "Green Chartreuse", "amount": "0.75", "unit": "oz" },
+      { "name": "Lime Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Maraschino Liqueur", "amount": "0.75", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add all ingredients to a cocktail shaker with ice",
+      "Shake vigorously for 10-15 seconds",
+      "Strain into a coupe glass",
+      "Garnish with a cherry"
+    ],
+    "garnish": "Maraschino cherry",
+    "glassware": "Coupe",
+    "ice": "none"
+  },
+  {
+    "id": 15,
+    "name": "Corpse Reviver No. 2",
+    "category": "Sour",
+    "spirit": "Gin",
+    "difficulty": "Intermediate",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Gin", "amount": "0.75", "unit": "oz" },
+      { "name": "Cointreau", "amount": "0.75", "unit": "oz" },
+      { "name": "Lillet Blanc", "amount": "0.75", "unit": "oz" },
+      { "name": "Lemon Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Absinthe", "amount": "1", "unit": "D" }
+    ],
+    "instructions": [
+      "Add all ingredients except absinthe to a shaker with ice",
+      "Shake vigorously for 10-15 seconds",
+      "Strain into a coupe glass",
+      "Add a dash of absinthe",
+      "Garnish with an orange twist"
+    ],
+    "garnish": "Orange twist",
+    "glassware": "Coupe",
+    "ice": "none"
+  },
+  {
+    "id": 16,
+    "name": "Mojito",
+    "category": "Sling/Fizz",
+    "spirit": "Rum",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "White Rum", "amount": "2", "unit": "oz" },
+      { "name": "Mint Leaves", "amount": "10", "unit": "leaves" },
+      { "name": "Lime Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" },
+      { "name": "Soda Water", "amount": "2", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add mint leaves and simple syrup to a tall glass",
+      "Gently muddle to release mint oils",
+      "Add lime juice and rum",
+      "Fill with ice",
+      "Top with soda water",
+      "Stir gently",
+      "Garnish with a mint sprig and lime wheel"
+    ],
+    "garnish": "Mint sprig and lime wheel",
+    "glassware": "Tall/Collins",
+    "ice": "Cubed"
+  },
+  {
+    "id": 17,
+    "name": "Gin Fizz",
+    "category": "Fizz",
+    "spirit": "Gin",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Gin", "amount": "2", "unit": "oz" },
+      { "name": "Lemon Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" },
+      { "name": "Soda Water", "amount": "3", "unit": "oz" }
+    ],
+    "instructions": [
+      "Add gin, lemon juice, and simple syrup to a shaker with ice",
+      "Shake for 10-15 seconds",
+      "Strain into a tall glass filled with fresh ice",
+      "Top with soda water",
+      "Stir gently",
+      "Garnish with a lemon wheel"
+    ],
+    "garnish": "Lemon wheel",
+    "glassware": "Tall/Collins",
+    "ice": "Cubed"
+  },
+  {
+    "id": 18,
+    "name": "Cosmo(politan)",
+    "category": "Spirit-Forward",
+    "spirit": "Vodka",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Vodka", "amount": "1.5", "unit": "oz" },
+      { "name": "Triple Sec", "amount": "0.75", "unit": "oz" },
+      { "name": "Lime Juice", "amount": "0.75", "unit": "oz" },
+      { "name": "Cranberry Juice", "amount": "0.5", "unit": "oz" }
+    ],
+    "instructions": [
+      "Rim Cocktail glass with sugar",
+      "Add all ingredients to a cocktail shaker with ice",
+      "Shake vigorously for 10-15 seconds",
+      "Strain into a chilled cocktail glass"
+    ],
+    "garnish": "Sugar",
+    "glassware": "Cocktail",
+    "ice": "none"
+  },
+  {
+    "id": 19,
+    "name": "Lemon Drop",
+    "category": "Sour",
+    "spirit": "Vodka",
+    "difficulty": "Easy",
+    "tags": ["Classics"],
+    "ingredients": [
+      { "name": "Vodka", "amount": "2", "unit": "oz" },
+      { "name": "Triple Sec", "amount": "0.5", "unit": "oz" },
+      { "name": "Lemon Juice", "amount": "1", "unit": "oz" },
+      { "name": "Simple Syrup", "amount": "0.5", "unit": "oz" }
+    ],
+    "instructions": [
+      "Rim Cocktail glass with sugar",
+      "Add all ingredients to a cocktail shaker with ice",
+      "Shake vigorously for 10-15 seconds",
+      "Strain into a chilled cocktail glass"
+    ],
+    "garnish": "Sugar",
+    "glassware": "Cocktail",
+    "ice": "none"
+  }
+]
